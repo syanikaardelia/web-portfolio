@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, FileDown } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
 interface NavbarProps {
@@ -31,8 +31,8 @@ export const Navbar: React.FC<NavbarProps> = () => {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
-          ? 'bg-white/90 backdrop-blur-md border-b border-navy-100 shadow-sm py-3'
-          : 'bg-transparent py-5'
+        ? 'bg-white/90 backdrop-blur-md border-b border-navy-100 shadow-sm py-3'
+        : 'bg-transparent py-5'
         }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -60,18 +60,6 @@ export const Navbar: React.FC<NavbarProps> = () => {
               </a>
             ))}
           </nav>
-
-          {/* Desktop Action Button */}
-          <div className="hidden md:flex items-center space-x-4">
-            <a
-              href={portfolioData.personal.cvUrl}
-              download
-              className="inline-flex items-center space-x-2 text-sm font-semibold px-4 py-2 rounded-full bg-brand-50 text-brand-700 hover:bg-brand-600 hover:text-white border border-brand-200 hover:border-brand-600 shadow-sm transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600"
-            >
-              <FileDown className="w-4 h-4" />
-              <span>Download CV</span>
-            </a>
-          </div>
 
           {/* Mobile Menu Button */}
           <div className="flex md:hidden items-center">
@@ -101,18 +89,6 @@ export const Navbar: React.FC<NavbarProps> = () => {
                 {link.label}
               </a>
             ))}
-            <div className="pt-2 border-t border-navy-100 mt-2">
-              <a
-                href={portfolioData.personal.cvUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => setMobileMenuOpen(false)}
-                className="w-full flex items-center justify-center space-x-2 text-sm font-semibold px-4 py-2.5 rounded-xl bg-brand-600 text-white hover:bg-brand-700 shadow transition-all duration-200"
-              >
-                <FileDown className="w-4 h-4" />
-                <span>Download CV</span>
-              </a>
-            </div>
           </nav>
         </div>
       )}

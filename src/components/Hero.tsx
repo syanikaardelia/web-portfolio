@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, FileDown, Mail } from 'lucide-react';
+import { ArrowRight, Mail } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import { FloralMotif } from './FloralMotif';
 import { LinkedInIcon } from './Icons';
@@ -45,16 +45,6 @@ export const Hero: React.FC = () => {
                 <span>Explore My Work</span>
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
               </a>
-
-              <a
-                href={portfolioData.personal.cvUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center space-x-2 px-6 py-3.5 rounded-xl bg-white text-navy-700 font-semibold text-sm border border-navy-200 hover:border-brand-300 hover:bg-brand-50 hover:text-brand-800 shadow-sm transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 w-full sm:w-auto"
-              >
-                <FileDown className="w-4 h-4 text-brand-600" />
-                <span>Download CV</span>
-              </a>
             </div>
 
             {/* Quick Contact Icons / Links */}
@@ -98,7 +88,7 @@ export const Hero: React.FC = () => {
                   />
                   {/* Subtle gradient overlay at bottom for smooth contrast */}
                   <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-navy-950/60 to-transparent"></div>
-                  
+
                   {/* Name badge overlay */}
                   <div className="absolute bottom-4 left-4 right-4 text-white">
                     <p className="text-base font-bold tracking-tight">{portfolioData.personal.name}</p>
