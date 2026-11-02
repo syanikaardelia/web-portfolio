@@ -96,22 +96,6 @@ export const Hero: React.FC = () => {
                   </div>
                 </div>
               </div>
-
-              {/* Understated Floating Badges */}
-              <div className="absolute -top-3 right-4 z-20 hidden sm:inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-full bg-white/95 backdrop-blur shadow-card border border-brand-100 text-xs font-semibold text-navy-800">
-                <span className="w-2 h-2 rounded-full bg-brand-600"></span>
-                <span>Talent Assessment</span>
-              </div>
-
-              <div className="absolute top-1/3 -left-5 z-20 hidden sm:inline-flex items-center space-x-1.5 px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur shadow-card border border-brand-100 text-xs font-semibold text-navy-800">
-                <span className="w-2 h-2 rounded-full bg-blue-500"></span>
-                <span>People Development</span>
-              </div>
-
-              <div className="absolute -bottom-3 left-8 z-20 hidden sm:inline-flex items-center space-x-1.5 px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur shadow-card border border-brand-100 text-xs font-semibold text-navy-800">
-                <span className="w-2 h-2 rounded-full bg-indigo-500"></span>
-                <span>Organizational Psychology</span>
-              </div>
             </div>
           </div>
         </div>
