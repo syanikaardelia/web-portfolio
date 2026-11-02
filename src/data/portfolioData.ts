@@ -50,7 +50,7 @@ export const portfolioData = {
   personal: {
     name: "Syanika Ardelia Erwanto",
     shortName: "Syanika",
-    headline: "Psychology Graduate · Talent & People Development",
+    headline: "Psychology Graduate",
     tagline: "Understanding people. Developing potential.",
     bioShort:
       "Psychology graduate from Universitas Airlangga with practical exposure in human resources, assessment center operations, and organizational coordination.",
@@ -73,7 +73,7 @@ export const portfolioData = {
     focusAreas: [
       "Human Resources",
       "Talent Assessment",
-      "Organizational Psychology",
+      "People & Culture",
       "People Development",
       "Learning & Development",
     ],
