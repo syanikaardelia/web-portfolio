@@ -204,7 +204,7 @@ export const portfolioData = {
       title: "Organizational Analysis",
       category: "Organizational Analysis",
       course: "Organizational Assessment & Intervention",
-      year: "2025",
+      year: "2024",
       shortDescription:
         "Organizational diagnosis applying Galbraith's STAR Model to evaluate strategy, structure, processes, rewards, and people development.",
       fullDescription:
@@ -224,7 +224,7 @@ export const portfolioData = {
       title: "Team Building & Organizational Intervention",
       category: "Training Design",
       course: "Organizational Assessment & Intervention",
-      year: "2025",
+      year: "2024",
       shortDescription:
         "One-day experiential training intervention designed to improve team communication, empathy, and collaboration with a 4-level Kirkpatrick evaluation plan.",
       fullDescription:
@@ -282,7 +282,7 @@ export const portfolioData = {
       title: "Training Program Review",
       category: "Learning & Development",
       course: "Training & Career",
-      year: "2026",
+      year: "2025",
       shortDescription:
         "Systematic review of corporate training programs across the ADDIE stages with targeted recommendations for TNA and post-training evaluation.",
       fullDescription:
@@ -302,7 +302,7 @@ export const portfolioData = {
       title: "Personal Career Development",
       category: "Career Development",
       course: "Training & Career",
-      year: "2026",
+      year: "2025",
       shortDescription:
         "Individual career assessment utilizing Belbin Team Roles, Spectral Management Theory, and structured diagnostic interviews.",
       fullDescription:
