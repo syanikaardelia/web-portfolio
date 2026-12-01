@@ -6,7 +6,7 @@ import { LinkedInIcon } from './Icons';
 
 export const Hero: React.FC = () => {
   return (
-    <section className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
+    <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden">
       {/* Decorative subtle background accents */}
       <div className="absolute top-20 right-10 text-brand-200 pointer-events-none hidden lg:block">
         <FloralMotif size={96} opacity={0.35} />
@@ -20,13 +20,27 @@ export const Hero: React.FC = () => {
           {/* Left Column: Editorial Headline & Bio */}
           <div className="lg:col-span-7 flex flex-col items-start">
             {/* Eyebrow badge */}
-            <div className="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-brand-50 border border-brand-200/80 text-brand-800 text-xs sm:text-sm font-medium mb-6">
+            <div className="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-brand-50 border border-brand-200/80 text-brand-800 text-xs sm:text-sm font-medium mb-5">
               <span className="w-1.5 h-1.5 rounded-full bg-brand-600 animate-pulse"></span>
               <span>{portfolioData.personal.headline}</span>
             </div>
 
+            {/* Prominent Name Introduction */}
+            <div className="mb-5">
+              <p className="text-xs uppercase tracking-[0.2em] font-semibold text-navy-400 mb-1">
+                Hello, I&apos;m
+              </p>
+              <p className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight bg-gradient-to-r from-navy-950 via-brand-800 to-brand-600 bg-clip-text text-transparent">
+                {portfolioData.personal.name}
+              </p>
+              <div className="mt-2.5 flex items-center space-x-2">
+                <span className="h-1 w-12 rounded-full bg-gradient-to-r from-brand-600 to-brand-400"></span>
+                <span className="h-1 w-3 rounded-full bg-brand-200"></span>
+              </div>
+            </div>
+
             {/* Headline */}
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-navy-950 leading-[1.12] mb-6">
+            <h1 className="text-xl sm:text-2xl lg:text-3xl font-bold tracking-tight text-navy-950 leading-[1.2] mb-6">
               Understanding people.{' '}
               <span className="text-brand-600 block sm:inline">Developing potential.</span>
             </h1>

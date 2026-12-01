@@ -68,6 +68,7 @@ export const portfolioData = {
 
   education: {
     institution: "Universitas Airlangga",
+    logo: "/assets/logo-unair.png",
     degree: "Bachelor of Psychology",
     period: "2022 – 2026",
     gpa: "3.66 / 4.00",

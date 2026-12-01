@@ -62,7 +62,16 @@ export const About: React.FC = () => {
                 <span>Education</span>
               </div>
               <div className="pl-7 space-y-1 border-l-2 border-brand-200">
-                <h4 className="text-lg font-bold text-navy-950">{education.institution}</h4>
+                <div className="flex items-center space-x-3">
+                  {education.logo && (
+                    <img
+                      src={education.logo}
+                      alt={`${education.institution} logo`}
+                      className="w-12 h-12 object-contain flex-shrink-0"
+                    />
+                  )}
+                  <h4 className="text-lg font-bold text-navy-950">{education.institution}</h4>
+                </div>
                 <p className="text-sm font-medium text-navy-700">{education.degree}</p>
                 <div className="flex items-center space-x-3 text-xs text-navy-500 pt-1">
                   <span>{education.period}</span>
