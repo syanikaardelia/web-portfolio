@@ -6,12 +6,12 @@ export const Footer: React.FC = () => {
   const { personal } = portfolioData;
 
   return (
-    <footer className="py-12 bg-white border-t border-navy-100">
+    <footer className="py-12 bg-cream-50/40 border-t border-navy-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           {/* Brand & Positioning */}
           <div className="flex items-center space-x-3 text-center md:text-left">
-            <div className="text-brand-600">
+            <div className="text-teal-600">
               <FloralMotif size={24} opacity={0.9} />
             </div>
             <div>
