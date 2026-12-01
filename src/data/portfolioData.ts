@@ -11,6 +11,7 @@ export interface Project {
   tags: string[];
   image?: string;
   methodology?: string;
+  driveUrl?: string;
 }
 
 export interface Experience {
@@ -216,7 +217,7 @@ export const portfolioData = {
         "Delivered actionable recommendations for talent development and structural alignment.",
       ],
       tags: ["Organizational Analysis", "STAR Model", "People Development"],
-
+      driveUrl: "https://drive.google.com/file/d/1En5njc3_TvWuMwB42XgDxh8dSLGIS-j6/view",
     },
     {
       id: "project-02",
@@ -236,6 +237,7 @@ export const portfolioData = {
         "Developed facilitator handbooks and participant reflection workbooks.",
       ],
       tags: ["Training Design", "Team Development", "Kirkpatrick Model"],
+      driveUrl: "https://drive.google.com/file/d/1eOe_KJop2RZzOluZlbH2fQaryRtVru3H/view?usp=sharing",
     },
     {
       id: "project-03",
@@ -255,6 +257,7 @@ export const portfolioData = {
         "Authored interactive roleplay scripts simulating difficult managerial conversations.",
       ],
       tags: ["Leadership Development", "Training Design", "Learning Evaluation"],
+      driveUrl: "https://drive.google.com/file/d/1TF6gdbCEXegB5otqYzCfMQBZf_pwqwPB/view",
     },
     {
       id: "project-04",
@@ -274,7 +277,7 @@ export const portfolioData = {
         "Conducted external PESTEL and internal SWOT analyses to align talent strategy with business viability.",
       ],
       tags: ["Talent Acquisition", "Competency Framework", "Business Strategy"],
-
+      driveUrl: "https://drive.google.com/file/d/1heI-ZbKZhgurhGwj5yyBi5P10bxieAdd/view",
     },
     {
       id: "project-05",
@@ -294,7 +297,7 @@ export const portfolioData = {
         "Recommended interactive digital learning tools to boost participant engagement and knowledge retention.",
       ],
       tags: ["Learning & Development", "Training Needs Analysis", "Program Evaluation"],
-
+      driveUrl: "https://drive.google.com/file/d/1jY4EfNVXyjPol038bjUmk1vMi0SkvDOw/view?usp=sharing",
     },
     {
       id: "project-06",
@@ -314,7 +317,7 @@ export const portfolioData = {
         "Provided grounded recommendations matching strengths to organizational job roles.",
       ],
       tags: ["Career Development", "Assessment", "Individual Development"],
-
+      driveUrl: "https://drive.google.com/file/d/1QeJ_f9KI8xRBN29pQeOixrW_3k5fI2Ji/view",
     },
   ] as Project[],
 

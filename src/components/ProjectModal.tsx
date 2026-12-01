@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { X, CheckCircle, Tag, BookOpen, Layers } from 'lucide-react';
+import { X, CheckCircle, Tag, BookOpen, Layers, ExternalLink } from 'lucide-react';
 import { Project } from '../data/portfolioData';
 
 interface ProjectModalProps {
@@ -136,10 +136,21 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
         </div>
 
         {/* Modal Footer */}
-        <div className="p-6 bg-navy-50/60 border-t border-navy-100 flex justify-end">
+        <div className="p-6 bg-navy-50/60 border-t border-navy-100 flex flex-wrap items-center justify-between gap-3">
+          {project.driveUrl && (
+            <a
+              href={project.driveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-xl bg-brand-700 text-white font-semibold text-sm hover:bg-brand-800 shadow-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600"
+            >
+              <span>View Project File</span>
+              <ExternalLink className="w-4 h-4" />
+            </a>
+          )}
           <button
             onClick={onClose}
-            className="px-5 py-2.5 rounded-xl bg-navy-900 text-white font-medium text-sm hover:bg-navy-800 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600"
+            className="ml-auto px-5 py-2.5 rounded-xl bg-navy-900 text-white font-medium text-sm hover:bg-navy-800 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600"
           >
             Close Details
           </button>

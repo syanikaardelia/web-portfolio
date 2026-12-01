@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowUpRight, BookOpen } from 'lucide-react';
+import { ArrowUpRight, BookOpen, ExternalLink } from 'lucide-react';
 import { portfolioData, Project } from '../data/portfolioData';
 import { ProjectModal } from './ProjectModal';
 import { FloralMotif } from './FloralMotif';
@@ -94,9 +94,25 @@ export const ProjectsSection: React.FC = () => {
                   ))}
                 </div>
 
-                <div className="pt-3 border-t border-navy-100 flex items-center justify-between text-xs font-semibold text-brand-700 group-hover:text-brand-800">
-                  <span>View Project Details</span>
-                  <ArrowUpRight className="w-4 h-4 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                <div className="pt-3 border-t border-navy-100 flex items-center justify-between gap-2 text-xs font-semibold">
+                  <span className="inline-flex items-center space-x-1 text-brand-700 group-hover:text-brand-800">
+                    <span>View Details</span>
+                    <ArrowUpRight className="w-3.5 h-3.5 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                  </span>
+
+                  {project.driveUrl && (
+                    <a
+                      href={project.driveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                      aria-label={`Open ${project.title} on Google Drive`}
+                      className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg bg-brand-50 text-brand-700 hover:bg-brand-700 hover:text-white border border-brand-200/80 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600"
+                    >
+                      <span>Open Drive</span>
+                      <ExternalLink className="w-3.5 h-3.5" />
+                    </a>
+                  )}
                 </div>
               </div>
             </div>
