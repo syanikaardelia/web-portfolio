@@ -130,6 +130,8 @@ export const portfolioData = {
         "Coordinated schedules, candidate communications, and operational logistics with 20+ assessors and role players.",
         "Assisted in developing competency-based training materials and assessment guidelines to support employee development initiatives.",
         "Supported employee well-being initiatives through Psychological First Aid (PFA) programs and mental health campaigns.",
+        "Assisted in developing and updating employee development materials, operational guidelines, and presentation decks to support organizational learning initiatives.",
+        "Reviewed existing training modules and relevant references to improve the accuracy and relevance of learning materials.",
       ],
       tags: [
         "Talent Assessment",
