@@ -8,7 +8,6 @@ export const Hero: React.FC = () => {
   const hrHighlights = [
     { label: 'Universitas Airlangga', value: 'Cum Laude · 3.66' },
     { label: 'Assessment Center', value: '500+ Candidates' },
-    { label: 'Core Focus', value: 'HR · Assessment · L&D' },
   ];
 
   return (
@@ -34,7 +33,7 @@ export const Hero: React.FC = () => {
               <span className="w-2 h-2 rounded-full bg-teal-600 animate-pulse"></span>
               <span>{portfolioData.personal.headline}</span>
               <span className="text-teal-400">•</span>
-              <span className="text-brand-700 font-bold">HR &amp; People Development</span>
+              <span className="text-brand-700 font-bold">HR &amp; People Development Enthusiast</span>
             </div>
 
             {/* Prominent Name Introduction */}
@@ -63,7 +62,7 @@ export const Hero: React.FC = () => {
             </p>
 
             {/* Quick HR Highlights Strip */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 w-full max-w-2xl mb-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 w-full max-w-lg mb-8">
               {hrHighlights.map((item, idx) => {
                 const borders = [
                   'border-l-4 border-l-brand-700 border-brand-200/80',
