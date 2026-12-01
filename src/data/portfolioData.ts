@@ -45,6 +45,7 @@ export interface Certification {
   year: string;
   image?: string;
   skills: string[];
+  driveUrl?: string;
 }
 
 export const portfolioData = {
@@ -466,6 +467,7 @@ export const portfolioData = {
       year: "2026",
       image: "/assets/certificate-1.jpg",
       skills: ["HR Operations", "Talent Management", "Recruitment & Development"],
+      driveUrl: "https://drive.google.com/file/d/1EeOeFcfJr0e4lltC9peEh80OzObKMBEl/view?usp=sharing",
     },
     {
       id: "yureka",
@@ -474,6 +476,7 @@ export const portfolioData = {
       year: "2026",
       image: "/assets/certificate-2.jpg",
       skills: ["Workplace English", "Professional Communication", "Business Writing"],
+      driveUrl: "https://drive.google.com/file/d/1SRkph3aO_Ze3q64aYMdgQhNW4Bcfr9fJ/view?usp=sharing",
     },
   ] as Certification[],
 };

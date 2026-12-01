@@ -1,5 +1,5 @@
 import React from 'react';
-import { Award, Calendar, CheckCircle } from 'lucide-react';
+import { Award, Calendar, CheckCircle, ExternalLink } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import { FloralMotif } from './FloralMotif';
 
@@ -76,9 +76,24 @@ export const CertificationsSection: React.FC = () => {
                 </div>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-navy-100 flex items-center text-xs text-navy-500 font-medium">
-                <CheckCircle className="w-4 h-4 text-brand-600 mr-1.5" />
-                <span>Documented in official portfolio</span>
+              <div className="mt-6 pt-4 border-t border-navy-100 flex items-center justify-between gap-2 text-xs text-navy-500 font-medium">
+                <span className="inline-flex items-center">
+                  <CheckCircle className="w-4 h-4 text-brand-600 mr-1.5 flex-shrink-0" />
+                  <span>Documented in official portfolio</span>
+                </span>
+
+                {cert.driveUrl && (
+                  <a
+                    href={cert.driveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Open ${cert.title} certificate on Google Drive`}
+                    className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg bg-brand-50 text-brand-700 hover:bg-brand-700 hover:text-white border border-brand-200/80 font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 flex-shrink-0"
+                  >
+                    <span>Open Drive</span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+                )}
               </div>
             </div>
           ))}

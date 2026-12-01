@@ -32,7 +32,7 @@ export const ContactSection: React.FC = () => {
               </h2>
 
               <p className="text-base sm:text-xl text-brand-100/90 max-w-2xl font-normal leading-relaxed">
-                "I'm always open to conversations around talent, people development, and opportunities to grow."
+                "Always eager to learn, collaborate, and contribute to meaningful initiatives that support people and organizational growth."
               </p>
 
               {/* Direct Primary Contact Buttons */}
